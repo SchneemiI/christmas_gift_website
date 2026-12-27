@@ -90,7 +90,12 @@ function showGift(gift) {
 }
 
 
-const config = typeof firebaseConfig !== "undefined" ? firebaseConfig : null;
+const config = {
+    apiKey: "AIzaSyD8Eph18x-5uM7d3Sjk2tm8SypJp5x_Vj4",
+    authDomain: "christmastre-9af63.firebaseapp.com",
+    databaseURL: "https://christmastre-9af63-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "christmastre-9af63"
+};
 const statusLine = document.getElementById("status");
 const note = form.querySelector(".note");
 const storageKey = "christmas-tree-gifts-v1";
