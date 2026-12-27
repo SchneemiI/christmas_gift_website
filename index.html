@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+  <title>Document</title>
+</head>
+<body>
+    <h1>Send me messag!</h1>
+    <p id="count">0 messag!</p>
+    <p id="status" role="status" hidden></p>
+    <div id="tree">
+        <img id="tree_img" src="christmas_tree.png" alt="christmas_tree">
+    </div>
+    <p id="hint" hidden>tap to leav gift</p>
+    <dialog id="writeBox">
+    <form id="form">
+        <h2>Send me a message!</h2>
+
+        <p>Pick a gift:</p>
+        <div id="picker">
+            <label>
+                <input type="radio" name="gift" value="yellow_present.png" checked>
+                <img src="yellow_present.png" alt="Gift 1">
+            </label>
+
+            <label>
+                <input type="radio" name="gift" value="red_present.png">
+                <img src="red_present.png" alt="Gift 2">
+            </label>
+
+            <label>
+                <input type="radio" name="gift" value="blue_present.png">
+                <img src="blue_present.png" alt="Gift 3">
+            </label>
+
+            <label>
+                <input type="radio" name="gift" value="green_present.png">
+                <img src="green_present.png" alt="Gift 4">
+            </label>
+        </div>
+        <p>
+            <label for="name_input">your name</label>
+            <input id="name_input" type="text" maxlength="30" required>
+        </p>
+
+        <p>
+          <label for="message_input">your message</label>
+          <textarea id="message_input" maxlength="200" rows="4" required></textarea>
+        </p>
+
+        <p class="note">everyone see your messag!</p>
+
+        <button type="button" id="form_cancel">cancel</button>
+        <button type="submit">give gift</button>
+
+    </form>
+    </dialog>
+
+    <dialog id="readBox">
+        <img id="readGift" alt="" width="80">
+        <p id="readMessage"></p>
+        <p id="readName" class="note"></p>
+        <button id="close_button" class="outline">close</button>
+    </dialog>
+    <button id="hang_button">leav gift</button>
+    <button id="cancel_button" class="outline" hidden>no gift :[</button>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script defer src="script.js"></script>
+</body>
+</html>
